@@ -1,0 +1,9 @@
+node_modules/
+.env*
+!.env.example
+.uv-cache/
+.agents/
+.claude/
+*.user.toml
+_bmad/render/*
+!_bmad/render/.gitignore

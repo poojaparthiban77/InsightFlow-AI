@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InsightFlow AI</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="toast" class="toast" role="status"></div>
+  <header class="topbar"><div class="brand"><span class="brand-mark">✦</span><span>InsightFlow <em>AI</em></span></div><div class="top-actions"><span id="workspace-label">Acme Product Workspace</span><button id="reset-btn" class="ghost">Reset demo</button><button id="user-btn" class="avatar">D</button></div></header>
+  <div class="shell">
+    <aside class="sidebar"><div class="workspace-card"><span class="workspace-icon">A</span><div><strong>Acme Product</strong><small>Workspace</small></div><span class="chevron">⌄</span></div><nav>
+      <button class="nav-item active" data-view="overview"><span>⌂</span> Overview</button>
+      <button class="nav-item" data-view="feedback"><span>▤</span> Feedback <b id="feedback-count">0</b></button>
+      <button class="nav-item" data-view="insights"><span>✧</span> Insights <b id="insight-count">0</b></button>
+      <button class="nav-item" data-view="opportunities"><span>◈</span> Prioritization</button>
+      <button class="nav-item" data-view="roadmap"><span>▥</span> Roadmap <span class="beta">BETA</span></button>
+    </nav><div class="sidebar-footer"><div class="help-card"><strong>Need a hand?</strong><span>Learn how InsightFlow turns feedback into decisions.</span><button>View guide →</button></div><small>InsightFlow AI · MVP</small></div></aside>
+    <main id="app" class="content"></main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>

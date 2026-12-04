@@ -1,0 +1,10 @@
+{
+  "name": "insightflow-ai-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "InsightFlow AI local MVP",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
